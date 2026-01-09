@@ -1,0 +1,25 @@
+﻿@model trithucsach.Models.Chapter
+
+<h2>
+    📘 @Model.Book.Title
+    <small class="text-muted">– Chương @Model.ChapterNumber</small>
+</h2>
+
+<h4 class="mt-3">@Model.ChapterTitle</h4>
+
+<hr />
+
+<div style="line-height:1.8; font-size:16px">
+    @Html.Raw(Model.Content)
+</div>
+
+<hr />
+
+<p class="text-muted">
+    👁️ Lượt xem: @(Model.ViewCount ?? 0)
+</p>
+
+<a href="@Url.Action("Detail","Book", new { id = Model.BookID })"
+   class="btn btn-secondary">
+    ⬅️ Quay lại sách
+</a>

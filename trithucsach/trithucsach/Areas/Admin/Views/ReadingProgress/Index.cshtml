@@ -1,0 +1,33 @@
+﻿@model IEnumerable<trithucsach.Models.ReadingProgress>
+@{
+    ViewBag.Title = "Quản lý Tiến độ đọc";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>📑 Tiến độ đọc</h2>
+
+<table class="table table-bordered table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>User</th>
+            <th>Sách</th>
+            <th>Chapter</th>
+            <th>Ngày đọc cuối</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.User?.Username</td>
+                <td>@item.Book?.Title</td>
+                <td>@item.Chapter?.ChapterTitle</td>
+                <td>@item.LastReadAt?.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a href="@Url.Action("Delete", new { userId = item.UserID, bookId = item.BookID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

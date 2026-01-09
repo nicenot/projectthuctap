@@ -1,0 +1,28 @@
+﻿@model trithucsach.Models.User
+
+@{
+    ViewBag.Title = "Chỉnh sửa hồ sơ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">✏️ Chỉnh sửa hồ sơ</h2>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            @Html.LabelFor(m => m.FullName, "Họ tên")
+            @Html.TextBoxFor(m => m.FullName, new { @class = "form-control" })
+        </div>
+
+        <div class="mb-3">
+            @Html.LabelFor(m => m.Email, "Email")
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        </div>
+
+        <button type="submit" class="btn btn-success">💾 Lưu</button>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">⬅ Quay lại</a>
+    }
+</div>

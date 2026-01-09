@@ -1,0 +1,124 @@
+﻿@{
+    ViewBag.Title = "Dashboard Admin";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<style>
+    .dashboard-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+
+    .dashboard-card {
+        flex: 1 1 calc(25% - 16px);
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 18px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        text-align: center;
+        transition: all 0.2s ease;
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+
+        .dashboard-card h6 {
+            font-size: 0.95rem;
+            color: #6c757d;
+            margin-bottom: 6px;
+        }
+
+        .dashboard-card .count {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #212529;
+        }
+
+        .dashboard-card a {
+            margin-top: 8px;
+            display: inline-block;
+            font-size: 0.85rem;
+        }
+
+    .table-responsive {
+        background: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .table thead {
+        background: #343a40;
+        color: #fff;
+    }
+
+    @@media (max-width: 992px) {
+        .dashboard-card {
+            flex: 1 1 calc(50% - 16px);
+        }
+    }
+
+    @@media (max-width: 576px) {
+        .dashboard-card {
+            flex: 1 1 100%;
+        }
+    }
+</style>
+
+<h2 class="mb-4">🏠 Dashboard Admin</h2>
+
+<div class="dashboard-row">
+    <div class="dashboard-card">
+        <h6>📚 Tổng số sách</h6>
+        <div class="count">@ViewBag.TotalBooks</div>
+        <a href="/Admin/Books/Index" class="btn btn-outline-secondary btn-sm">Quản lý</a>
+    </div>
+
+    <div class="dashboard-card">
+        <h6>✍️ Tác giả</h6>
+        <div class="count">@ViewBag.TotalAuthors</div>
+        <a href="/Admin/Authors/Index" class="btn btn-outline-secondary btn-sm">Quản lý</a>
+    </div>
+
+    <div class="dashboard-card">
+        <h6>📂 Danh mục</h6>
+        <div class="count">@ViewBag.TotalCategories</div>
+        <a href="/Admin/Categories/Index" class="btn btn-outline-secondary btn-sm">Quản lý</a>
+    </div>
+
+    <div class="dashboard-card">
+        <h6>👤 Người dùng</h6>
+        <div class="count">@ViewBag.TotalUsers</div>
+        <a href="/Admin/Users/Index" class="btn btn-outline-secondary btn-sm">Quản lý</a>
+    </div>
+</div>
+
+<h4 class="mb-3">📖 5 sách mới nhất</h4>
+
+<div class="table-responsive">
+    <table class="table table-sm table-hover table-bordered mb-0">
+        <thead>
+            <tr>
+                <th>Tiêu đề</th>
+                <th>Tác giả</th>
+                <th>Danh mục</th>
+                <th>Ngày tạo</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var book in ViewBag.LatestBooks)
+            {
+                <tr>
+                    <td>@book.Title</td>
+                    <td>@book.Author?.AuthorName</td>
+                    <td>@book.Category?.CategoryName</td>
+                    <td>@book.CreatedAt?.ToString("dd/MM/yyyy")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

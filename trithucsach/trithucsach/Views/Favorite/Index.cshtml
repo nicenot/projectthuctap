@@ -1,0 +1,30 @@
+﻿@model List<trithucsach.Models.Book>
+
+<h2>📌 Sách yêu thích</h2>
+
+@if (!Model.Any())
+{
+    <p>Bạn chưa yêu thích sách nào.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <tr>
+            <th>Tiêu đề</th>
+            <th>Tác giả</th>
+            <th></th>
+        </tr>
+
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author?.AuthorName</td>
+                <td>
+                    <a href="/Book/Detail/@book.BookID" class="btn btn-sm btn-primary">Xem</a>
+                    <a href="/Favorite/Remove?bookId=@book.BookID" class="btn btn-sm btn-danger">Bỏ</a>
+                </td>
+            </tr>
+        }
+    </table>
+}

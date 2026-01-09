@@ -1,0 +1,39 @@
+﻿@model trithucsach.Models.Author
+
+<h2>👤 Chi tiết tác giả</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Tên tác giả</th>
+        <td>@Model.AuthorName</td>
+    </tr>
+    <tr>
+        <th>Tiểu sử</th>
+        <td>@Model.Bio</td>
+    </tr>
+    <tr>
+        <th>Số sách</th>
+        <td>@Model.Books.Count()</td>
+    </tr>
+</table>
+
+<h4>📖 Danh sách sách của tác giả</h4>
+@if (Model.Books.Any())
+{
+    <ul>
+        @foreach (var book in Model.Books)
+        {
+            <li>@book.Title</li>
+        }
+    </ul>
+}
+else
+{
+    <p>Chưa có sách nào.</p>
+}
+
+<p>
+    <a href="@Url.Action("Edit", new { id = Model.AuthorID })" class="btn btn-warning">✏️ Sửa</a>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Quay lại</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a> <!-- Thêm nút -->
+</p>

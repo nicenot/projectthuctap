@@ -1,0 +1,15 @@
+﻿@model trithucsach.Models.Category
+
+<h2>📂 Chi tiết danh mục</h2>
+
+<table class="table table-bordered">
+    <tr><th>Tên danh mục</th><td>@Model.CategoryName</td></tr>
+    <tr><th>Mô tả</th><td>@Model.Description</td></tr>
+    <tr><th>Số sách</th><td>@Model.Books.Count()</td></tr>
+</table>
+
+<p>
+    <a href="@Url.Action("Edit", new { id = Model.CategoryID })" class="btn btn-warning">✏️ Sửa</a>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Quay lại</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a>
+</p>

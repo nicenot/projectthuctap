@@ -1,0 +1,43 @@
+﻿@model IEnumerable<trithucsach.Models.Book>
+@{
+    ViewBag.Title = "Quản lý sách";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Quản lý sách</h2>
+
+<p>
+    <a class="btn btn-success" href="@Url.Action("Create")">➕ Thêm sách</a>
+</p>
+
+<table class="table table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>Tên sách</th>
+            <th>Tác giả</th>
+            <th>Lượt xem</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Author</td>
+                <td>@item.ViewCount</td>
+                <td>
+                    <a class="btn btn-info btn-sm"
+                       href="@Url.Action("Details", new { id = item.BookID })">Xem</a>
+
+                    <a class="btn btn-warning btn-sm"
+                       href="@Url.Action("Edit", new { id = item.BookID })">Sửa</a>
+
+                    <a class="btn btn-danger btn-sm"
+                       href="@Url.Action("Delete", new { id = item.BookID })"
+                       onclick="return confirm('Xóa sách này?');">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,15 @@
+﻿@model trithucsach.Models.Author
+
+<h2>🗑️ Xóa tác giả</h2>
+
+<p>Bạn có chắc chắn muốn xóa tác giả <strong>@Model.AuthorName</strong> không?</p>
+
+@using (Html.BeginForm("DeleteConfirmed", "Authors", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.AuthorID)
+
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a> <!-- Thêm nút -->
+}

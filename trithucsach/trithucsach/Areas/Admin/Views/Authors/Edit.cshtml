@@ -1,0 +1,24 @@
+﻿@model trithucsach.Models.Author
+
+<h2>✏️ Sửa tác giả</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.AuthorID)
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.AuthorName)
+        @Html.TextBoxFor(model => model.AuthorName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.AuthorName)
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Bio)
+        @Html.TextAreaFor(model => model.Bio, new { @class = "form-control", rows = 4 })
+    </div>
+
+    <button type="submit" class="btn btn-success">Lưu</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a> <!-- Thêm nút -->
+}

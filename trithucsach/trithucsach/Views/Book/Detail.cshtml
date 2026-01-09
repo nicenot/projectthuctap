@@ -1,0 +1,36 @@
+﻿@model trithucsach.Models.Book
+
+<div class="row">
+    <div class="col-md-4">
+        <img src="@Model.CoverImage" class="img-fluid rounded shadow" />
+    </div>
+
+    <div class="col-md-8">
+        <h2>@Model.Title</h2>
+
+        <p>
+            ✍️ <b>Tác giả:</b> @Model.Author?.AuthorName <br />
+            📂 <b>Danh mục:</b> @Model.Category?.CategoryName
+        </p>
+
+        <p>@Model.Description</p>
+
+        <!-- FAVORITE -->
+        <a href="/Favorite/Add?bookId=@Model.BookID" class="btn btn-warning mb-3">
+            ⭐ Thêm vào yêu thích
+        </a>
+
+        <h4>📖 Danh sách chương</h4>
+
+        <ul class="list-group">
+            @foreach (var chap in Model.Chapters.OrderBy(c => c.ChapterNumber))
+            {
+                <li class="list-group-item">
+                    <a href="@Url.Action("Read","Book", new { id = chap.ChapterID })">
+                        Chương @chap.ChapterNumber: @chap.ChapterTitle
+                    </a>
+                </li>
+            }
+        </ul>
+    </div>
+</div>

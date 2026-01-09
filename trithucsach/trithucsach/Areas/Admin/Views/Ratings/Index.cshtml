@@ -1,0 +1,35 @@
+﻿@model IEnumerable<trithucsach.Models.Rating>
+@{
+    ViewBag.Title = "Quản lý Rating";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>🏅 Danh sách Rating</h2>
+
+<table class="table table-bordered table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>User</th>
+            <th>Sách</th>
+            <th>Điểm</th>
+            <th>Comment</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.User?.Username</td>
+                <td>@item.Book?.Title</td>
+                <td>@item.Score</td>
+                <td style="max-width: 300px; white-space: pre-wrap;">@item.Comment</td>
+                <td>@item.CreatedAt?.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a href="@Url.Action("Delete", new { id = item.RatingID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

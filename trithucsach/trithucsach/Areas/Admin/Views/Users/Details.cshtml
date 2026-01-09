@@ -1,0 +1,18 @@
+﻿@model trithucsach.Models.User
+
+<h2>👤 Chi tiết người dùng</h2>
+
+<table class="table table-bordered">
+    <tr><th>Username</th><td>@Model.Username</td></tr>
+    <tr><th>Full Name</th><td>@Model.FullName</td></tr>
+    <tr><th>Email</th><td>@Model.Email</td></tr>
+    <tr><th>Role</th><td>@Model.Role</td></tr>
+    <tr><th>Status</th><td>@(Model.Status.GetValueOrDefault() ? "Active" : "Inactive")</td></tr>
+    <tr><th>Ngày tạo</th><td>@Model.CreatedAt?.ToString("dd/MM/yyyy")</td></tr>
+</table>
+
+<p>
+    <a href="@Url.Action("Edit", new { id = Model.UserID })" class="btn btn-warning">✏️ Sửa</a>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Quay lại</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a>
+</p>

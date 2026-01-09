@@ -1,0 +1,40 @@
+﻿@model IEnumerable<trithucsach.Models.Chapter>
+@{
+    ViewBag.Title = "Quản lý Chapter";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>📖 Danh sách Chapter</h2>
+<a href="@Url.Action("Create")" class="btn btn-success mb-3">➕ Thêm Chapter</a>
+
+<table class="table table-bordered table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>#</th>
+            <th>Sách</th>
+            <th>Chương số</th>
+            <th>Tiêu đề</th>
+            <th>ViewCount</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ChapterID</td>
+                <td>@item.Book?.Title</td>
+                <td>@item.ChapterNumber</td>
+                <td>@item.ChapterTitle</td>
+                <td>@item.ViewCount</td>
+                <td>@item.CreatedAt?.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a href="@Url.Action("Details", new { id = item.ChapterID })" class="btn btn-info btn-sm">👁️ Chi tiết</a>
+                    <a href="@Url.Action("Edit", new { id = item.ChapterID })" class="btn btn-warning btn-sm">✏️ Sửa</a>
+                    <a href="@Url.Action("Delete", new { id = item.ChapterID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

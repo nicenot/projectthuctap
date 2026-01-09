@@ -1,0 +1,29 @@
+﻿@model trithucsach.Models.Book
+
+<h2>📖 Chi tiết sách</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Tên sách</th>
+        <td>@Model.Title</td>
+    </tr>
+    <tr>
+        <th>Slug</th>
+        <td>@Model.Slug</td>
+    </tr>
+    <tr>
+        <th>Mô tả</th>
+        <td>@Model.Description</td>
+    </tr>
+    <tr>
+        <th>VIP</th>
+        <td>@(Model.IsVIP == true ? "VIP" : "Free")</td>
+    </tr>
+    <tr>
+        <th>Ngày tạo</th>
+        <td>@Model.CreatedAt</td>
+    </tr>
+</table>
+
+<a href="@Url.Action("Edit", new { id = Model.BookID })" class="btn btn-warning">✏️ Sửa</a>
+<a href="@Url.Action("Index")" class="btn btn-secondary">Quay lại</a>

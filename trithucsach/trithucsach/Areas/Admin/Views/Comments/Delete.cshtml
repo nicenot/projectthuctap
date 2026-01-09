@@ -1,0 +1,17 @@
+﻿@model trithucsach.Models.Comment
+@{
+    ViewBag.Title = "Xóa Comment";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>🗑️ Xóa Comment</h2>
+
+<p>Bạn có chắc chắn muốn xóa comment của <strong>@Model.User?.Username</strong> ở Chapter <strong>@Model.Chapter?.ChapterTitle</strong> không?</p>
+
+@using (Html.BeginForm("DeleteConfirmed", "Comments", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.CommentID)
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+}

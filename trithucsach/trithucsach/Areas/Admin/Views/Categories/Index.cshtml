@@ -1,0 +1,36 @@
+﻿@model IEnumerable<trithucsach.Models.Category>
+
+<h2>📂 Danh sách danh mục</h2>
+
+<p>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a>
+    <a href="@Url.Action("Create")" class="btn btn-success">➕ Thêm danh mục mới</a>
+</p>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover">
+        <thead>
+            <tr>
+                <th>Tên danh mục</th>
+                <th>Mô tả</th>
+                <th>Số sách</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var cat in Model)
+            {
+                <tr>
+                    <td>@cat.CategoryName</td>
+                    <td>@cat.Description</td>
+                    <td>@cat.Books.Count()</td>
+                    <td>
+                        <a href="@Url.Action("Details", new { id = cat.CategoryID })" class="btn btn-info btn-sm">👁️ Xem</a>
+                        <a href="@Url.Action("Edit", new { id = cat.CategoryID })" class="btn btn-warning btn-sm">✏️ Sửa</a>
+                        <a href="@Url.Action("Delete", new { id = cat.CategoryID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

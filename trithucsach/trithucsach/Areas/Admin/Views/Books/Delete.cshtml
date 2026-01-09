@@ -1,0 +1,31 @@
+﻿@model trithucsach.Models.Book
+
+<h2>🗑️ Xóa sách</h2>
+
+<div class="alert alert-danger">
+    Bạn có chắc chắn muốn xóa sách này không?
+</div>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Tên sách</th>
+        <td>@Model.Title</td>
+    </tr>
+    <tr>
+        <th>Mô tả</th>
+        <td>@Model.Description</td>
+    </tr>
+    <tr>
+        <th>VIP</th>
+        <td>@(Model.IsVIP == true ? "VIP" : "Free")</td>
+    </tr>
+</table>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.BookID)
+
+    <button type="submit" class="btn btn-danger">❌ Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+}

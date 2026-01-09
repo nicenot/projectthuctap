@@ -1,0 +1,1028 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\webbanhang\\trithucsach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|d:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\readingprogress\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\readingprogress\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\rating\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\rating\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\favorite\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\favorite\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\comment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\comment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\comment\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\comment\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\comment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\comment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\chapter\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\chapter\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\chapter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\chapter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\chapter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\chapter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\readingprogresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\readingprogresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\chapterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\chapterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\readingprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\readingprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\homeadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\homeadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\authors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\authors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\book\\read.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\book\\read.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\controllers\\baseadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\controllers\\baseadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\models\\datathuvien.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\models\\datathuvien.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|D:\\webbanhang\\trithucsach\\trithucsach\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B01C7BF9-EA9A-40D8-A5B5-E08FD4BDFB43}|trithucsach\\trithucsach.csproj|solutionrelative:trithucsach\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\ReadingProgress\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\ReadingProgress\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\ReadingProgress\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\ReadingProgress\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:48:42.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Rating\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Rating\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Rating\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Rating\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:48:15.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Favorite\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Favorite\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Favorite\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Favorite\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:47:39.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Comment\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Comment\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:47:07.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Comment\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Comment\\Details.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:46:55.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:46:41.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:45:44.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:48:04.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Details.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:45:24.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Chapter\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Chapter\\Index.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:45:10.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReadingProgressController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\ReadingProgressController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\ReadingProgressController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\ReadingProgressController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\ReadingProgressController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:41:47.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RatingsController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\RatingsController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\RatingsController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\RatingsController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\RatingsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwCkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:41:16.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FavoritesController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\FavoritesController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\FavoritesController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\FavoritesController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\FavoritesController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:40:55.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\CommentController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\CommentController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:40:34.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChaptersController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\ChaptersController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\ChaptersController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\ChaptersController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\ChaptersController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAUwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:40:17.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Rating.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Rating.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Rating.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:36:47.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Favorite.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Favorite.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Favorite.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Favorite.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:36:28.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Comment.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Comment.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Comment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:35:45.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReadingProgress.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\ReadingProgress.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\ReadingProgress.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\ReadingProgress.cs",
+              "RelativeToolTip": "trithucsach\\Models\\ReadingProgress.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:34:10.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:26:14.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:25:42.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:25:29.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:25:12.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAADwv00AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:24:21.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:14:21.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Chapter.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Chapter.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Chapter.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Chapter.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Chapter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwBwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:00:15.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:26:42.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:14:08.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:13:53.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAUwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:12:45.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Books\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Books\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:19:12.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Books\\Create.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:08:36.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Category.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Category.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:00:12.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T08:14:53.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Books\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Books\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:19:33.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Authors\\Delete.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Delete.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Authors\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:59:16.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Authors\\Edit.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Edit.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Authors\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:59:01.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Create.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Authors\\Create.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Create.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Authors\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:58:45.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Details.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Authors\\Details.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Details.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Authors\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:58:31.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Authors\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Authors\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Authors\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:58:14.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAI0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:47:15.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HomeAdminController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:46:29.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\User.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\User.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\User.cs",
+              "RelativeToolTip": "trithucsach\\Models\\User.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:28:18.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Books\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:08:11.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T16:02:35.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:30:22.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Author.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Author.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Author.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Author.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:54:36.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAUwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:57:24.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T14:57:22.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Read.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Read.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Book\\Read.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Read.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Book\\Read.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T14:57:53.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Views\\Books\\Edit.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:18:54.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv2YAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:06:20.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:04:41.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BaseAdminController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\BaseAdminController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\Controllers\\BaseAdminController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\Controllers\\BaseAdminController.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\Controllers\\BaseAdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:45:28.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "trithucsach\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:29:15.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T14:30:17.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\Book.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\Book.cs",
+              "RelativeToolTip": "trithucsach\\Models\\Book.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwCYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:55:37.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\BookController.cs",
+              "RelativeToolTip": "trithucsach\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:56:51.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Detail.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Book\\Detail.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Book\\Detail.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Book\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T14:57:38.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "datathuvien.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\datathuvien.edmx",
+              "RelativeDocumentMoniker": "trithucsach\\Models\\datathuvien.edmx",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Models\\datathuvien.edmx [Diagram1]",
+              "RelativeToolTip": "trithucsach\\Models\\datathuvien.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-05T07:24:02.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "trithucsach\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:45:34.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "trithucsach\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "trithucsach\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:26:04.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "trithucsach\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\webbanhang\\trithucsach\\trithucsach\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "trithucsach\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T14:30:02.656Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

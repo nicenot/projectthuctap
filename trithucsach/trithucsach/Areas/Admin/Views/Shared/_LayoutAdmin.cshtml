@@ -1,0 +1,126 @@
+﻿@* ~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml *@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Admin Panel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            position: fixed;
+            background: #343a40;
+            color: white;
+            padding-top: 15px;
+        }
+
+        .sidebar h4 {
+            border-bottom: 1px solid #495057;
+            text-align: center;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar a {
+            color: #adb5bd;
+            text-decoration: none;
+            display: block;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 3px 10px;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #495057;
+            color: white;
+        }
+
+        .content {
+            margin-left: 240px;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            table-layout: fixed;
+            word-wrap: break-word;
+        }
+
+        th, td {
+            vertical-align: middle !important;
+        }
+
+        .btn-dashboard {
+            margin-bottom: 15px;
+        }
+
+        .form-check-label {
+            margin-left: 5px;
+        }
+
+        /* Responsive table scroll */
+        @@media (max-width: 768px) {
+            .content {
+                margin-left: 0;
+                padding: 15px;
+            }
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h4>ADMIN PANEL</h4>
+
+        <a href="/Admin/HomeAdmin/Index">🏠 Dashboard</a>
+
+        <hr style="border-top: 1px solid #495057;">
+
+        <a href="/Admin/Books/Index">📚 Quản lý sách</a>
+        <a href="/Admin/Authors/Index">✍️ Quản lý tác giả</a>
+        <a href="/Admin/Categories/Index">📂 Quản lý danh mục</a>
+        <a href="/Admin/Chapters/Index">📖 Quản lý Chapter</a>
+
+        <hr style="border-top: 1px solid #495057;">
+
+        <a href="/Admin/Users/Index">👤 Quản lý người dùng</a>
+        <a href="/Admin/Comments/Index">💬 Quản lý Comment</a>
+        <a href="/Admin/Favorites/Index">⭐ Quản lý Favorite</a>
+        <a href="/Admin/Ratings/Index">🏅 Quản lý Rating</a>
+        <a href="/Admin/ReadingProgress/Index">📑 Tiến độ đọc</a>
+
+        <hr style="border-top: 1px solid #495057;">
+
+        <form action="/Admin/Auth/Logout" method="post" class="mt-3 text-center">
+            @Html.AntiForgeryToken()
+            <button type="button"
+                    class="btn btn-danger btn-sm w-75"
+                    onclick="window.location.href='/Account/Login'">
+                🚪 Đăng xuất
+            </button>
+        </form>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        @RenderBody()
+    </div>
+
+</body>
+</html>

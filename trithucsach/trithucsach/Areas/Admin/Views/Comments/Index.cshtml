@@ -1,0 +1,36 @@
+﻿@model IEnumerable<trithucsach.Models.Comment>
+@{
+    ViewBag.Title = "Quản lý Comment";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>💬 Danh sách Comment</h2>
+
+<table class="table table-bordered table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>#</th>
+            <th>User</th>
+            <th>Chapter</th>
+            <th>Nội dung</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CommentID</td>
+                <td>@item.User?.Username</td>
+                <td>@item.Chapter?.ChapterTitle</td>
+                <td style="max-width: 300px; white-space: pre-wrap;">@item.Content</td>
+                <td>@item.CreatedAt?.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a href="@Url.Action("Details", new { id = item.CommentID })" class="btn btn-info btn-sm">👁️ Chi tiết</a>
+                    <a href="@Url.Action("Delete", new { id = item.CommentID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

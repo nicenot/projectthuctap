@@ -1,0 +1,15 @@
+﻿@model trithucsach.Models.Category
+
+<h2>🗑️ Xóa danh mục</h2>
+
+<p>Bạn có chắc chắn muốn xóa danh mục <strong>@Model.CategoryName</strong> không?</p>
+
+@using (Html.BeginForm("DeleteConfirmed", "Categories", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.CategoryID)
+
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a>
+}

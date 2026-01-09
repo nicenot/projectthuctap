@@ -1,0 +1,18 @@
+﻿@model trithucsach.Models.Chapter
+@{
+    ViewBag.Title = "Xóa Chapter";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>🗑️ Xóa Chapter</h2>
+
+<p>Bạn có chắc chắn muốn xóa Chapter <strong>@Model.ChapterTitle</strong> thuộc sách <strong>@Model.Book?.Title</strong> không?</p>
+
+@using (Html.BeginForm("DeleteConfirmed", "Chapters", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.ChapterID)
+
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+}

@@ -1,0 +1,32 @@
+﻿@model IEnumerable<trithucsach.Models.Author>
+
+<h2>📚 Danh sách tác giả</h2>
+
+<p>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a> <!-- Nút về home -->
+    <a href="@Url.Action("Create")" class="btn btn-success">➕ Thêm tác giả mới</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Tên tác giả</th>
+            <th>Số sách</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.AuthorName</td>
+                <td>@item.Books.Count()</td>
+                <td>
+                    <a href="@Url.Action("Details", new { id = item.AuthorID })" class="btn btn-info btn-sm">👁️ Xem</a>
+                    <a href="@Url.Action("Edit", new { id = item.AuthorID })" class="btn btn-warning btn-sm">✏️ Sửa</a>
+                    <a href="@Url.Action("Delete", new { id = item.AuthorID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

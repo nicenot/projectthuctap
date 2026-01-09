@@ -1,0 +1,31 @@
+﻿@model IEnumerable<trithucsach.Models.Favorite>
+@{
+    ViewBag.Title = "Quản lý Favorite";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>⭐ Danh sách Favorite</h2>
+
+<table class="table table-bordered table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>User</th>
+            <th>Sách</th>
+            <th>Ngày thêm</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.User?.Username</td>
+                <td>@item.Book?.Title</td>
+                <td>@item.CreatedAt?.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a href="@Url.Action("Delete", new { id = item.UserID })" class="btn btn-danger btn-sm">🗑️ Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

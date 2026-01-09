@@ -1,0 +1,14 @@
+﻿@model trithucsach.Models.User
+
+<h2>🗑️ Xóa người dùng</h2>
+<p>Bạn có chắc chắn muốn xóa <strong>@Model.Username</strong> không?</p>
+
+@using (Html.BeginForm("DeleteConfirmed", "Users", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.UserID)
+
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+    <a href="/Admin/HomeAdmin/Index" class="btn btn-primary">🏠 Về Dashboard</a>
+}
